@@ -3,6 +3,7 @@
 # This source code is licensed under the CC-by-NC licence,
 # found in the LICENSE_CELL_DINO_CODE file in the root directory of this source tree.
 
+import utils.session
 import argparse
 from functools import partial
 import json
